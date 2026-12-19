@@ -1,1 +1,5 @@
-export const tools = [];
+import { jsonFormatterTool } from './jsonFormatter.js';
+
+export const tools = [
+  jsonFormatterTool
+];
