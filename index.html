@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DevForge Tools — Suíte de utilitários web offline-first para desenvolvedores: JSON Formatter, Regex Tester, JWT Decoder, Base64, Hash e UUID." />
+  <title>DevForge Tools — Utilitários para Desenvolvedores</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navegação de ferramentas">
+      <div class="sidebar-header">
+        <a href="#home" class="brand" data-route="home">
+          <span class="brand-icon" aria-hidden="true">⚡</span>
+          <div class="brand-text">
+            <strong>DevForge</strong>
+            <span>Developer Tools</span>
+          </div>
+        </a>
+        <button class="icon-btn mobile-close" id="closeSidebarBtn" aria-label="Fechar menu">✕</button>
+      </div>
+
+      <div class="sidebar-search">
+        <input
+          type="search"
+          id="toolSearchInput"
+          placeholder="Buscar ferramenta... (/)"
+          autocomplete="off"
+          aria-label="Buscar ferramenta"
+        />
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+
+      <div class="sidebar-footer">
+        <div class="privacy-badge" title="Todo o processamento acontece localmente no seu navegador">
+          <span class="dot"></span>
+          <span>100% Client-Side</span>
+        </div>
+        <a
+          href="https://github.com/JoseFilhoMax/devforge-tools"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="github-link"
+        >
+          GitHub ↗
+        </a>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-menu-btn" id="openSidebarBtn" aria-label="Abrir menu">☰</button>
+          <div>
+            <h1 class="page-title" id="pageTitle">Visão Geral</h1>
+            <p class="page-subtitle" id="pageSubtitle">Ferramentas rápidas, privadas e sem dependências externas.</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-ghost" id="themeToggleBtn" aria-label="Alternar tema">
+            <span id="themeIcon">☀️</span>
+            <span class="hide-sm" id="themeLabel">Claro</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
